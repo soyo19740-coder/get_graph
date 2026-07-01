@@ -7,3 +7,6 @@ int add;
 
 
 int acc;
+
+
+int addd;
